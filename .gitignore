@@ -1,0 +1,15 @@
+# Secrets & local config
+.env
+client_secret.json
+token.json
+
+# Generated drafts & media
+drafts/
+*.mp4
+*.mov
+*.mkv
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
