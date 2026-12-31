@@ -1,7 +1,5 @@
-# youtube-automation
-Creator-focused: Cut the busywork out of running a YouTube channel without expensive subscriptions.
-# YouTube Automation
 
+# YouTube Automation 
 A lightweight tool built to automate the repetitive parts of running a YouTube channel—from organizing content and preparing assets to streamlining uploads—without bloated setups or expensive subscriptions.
 
 ## Why I Built This
